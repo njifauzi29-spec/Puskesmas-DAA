@@ -1,0 +1,9 @@
+id,unit_asal,unit_tujuan,volume_pasien,waktu
+R01,A,B,50,09:00
+R02,A,C,20,09:02
+R03,B,D,45,09:05
+R04,C,D,15,09:07
+R05,D,E,40,09:10
+R06,E,B,35,09:12
+R07,E,F,10,09:15
+R08,F,C,9,09:18

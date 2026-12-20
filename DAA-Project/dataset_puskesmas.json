@@ -1,0 +1,65 @@
+[
+  {
+    "queue_id": "PK-001",
+    "queue_type": "REGULER",
+    "time_slot": "08:00",
+    "poli_id": "UMUM",
+    "doctor_id": "D1",
+    "parent_ref_id": null,
+    "status": "BOOKED"
+  },
+  {
+    "queue_id": "PK-002",
+    "queue_type": "REGULER",
+    "time_slot": "08:30",
+    "poli_id": "GIGI",
+    "doctor_id": "D2",
+    "parent_ref_id": null,
+    "status": "BOOKED"
+  },
+  {
+    "queue_id": "PK-003",
+    "queue_type": "REGULER",
+    "time_slot": "08:00",
+    "poli_id": "KIA",
+    "doctor_id": "D3",
+    "parent_ref_id": null,
+    "status": "BOOKED"
+  },
+  {
+    "queue_id": "RJ-001",
+    "queue_type": "RUJUKAN",
+    "time_slot": "09:00",
+    "poli_id": "LAB",
+    "doctor_id": "D4",
+    "parent_ref_id": "PK-001",
+    "status": "BOOKED"
+  },
+  {
+    "queue_id": "RJ-002",
+    "queue_type": "RUJUKAN",
+    "time_slot": "09:30",
+    "poli_id": "FARMASI",
+    "doctor_id": "D5",
+    "parent_ref_id": "RJ-001",
+    "status": "BOOKED"
+  },
+  {
+    "queue_id": "RJ-003",
+    "queue_type": "RUJUKAN",
+    "time_slot": "10:00",
+    "poli_id": "SPESIALIS",
+    "doctor_id": "D6",
+    "parent_ref_id": "RJ-002",
+    "status": "BOOKED"
+  },
+  {
+    "queue_id": "RJ-004",
+    "queue_type": "RUJUKAN",
+    "time_slot": "09:15",
+    "poli_id": "RADIOLOGI",
+    "doctor_id": "D7",
+    "parent_ref_id": "PK-001",
+    "status": "BOOKED"
+  }
+]
